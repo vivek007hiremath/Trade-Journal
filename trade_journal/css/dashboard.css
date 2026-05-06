@@ -1,0 +1,97 @@
+/* ============================================================
+   DASHBOARD.CSS
+   ============================================================ */
+
+.dashboard-hero {
+  background: linear-gradient(135deg, #141828, #1a2035);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-5);
+  margin-bottom: var(--sp-4);
+  position: relative;
+  overflow: hidden;
+}
+.dashboard-hero::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 180px; height: 180px;
+  background: radial-gradient(circle, rgba(61,142,248,0.15), transparent 70%);
+  pointer-events: none;
+}
+.hero-greeting { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; margin-bottom: 4px; }
+.hero-day { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px; color: var(--text-primary); }
+.hero-pnl {
+  margin-top: var(--sp-4);
+  display: flex;
+  align-items: flex-end;
+  gap: var(--sp-3);
+}
+.hero-pnl-value { font-size: 2rem; font-weight: 800; letter-spacing: -1.5px; font-family: var(--font-mono); }
+.hero-pnl-label { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; padding-bottom: 5px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-5);
+}
+.quick-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--trans-normal);
+  text-align: left;
+}
+.quick-action-btn:hover { border-color: var(--border-focus); background: var(--bg-card-hover); }
+.quick-action-btn:active { transform: scale(0.97); }
+.quick-action-icon {
+  width: 36px; height: 36px;
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+}
+.quick-action-label { font-size: 0.8rem; font-weight: 600; color: var(--text-primary); }
+.quick-action-sub { font-size: 0.7rem; color: var(--text-muted); }
+
+.recent-trades-list { display: flex; flex-direction: column; gap: var(--sp-3); }
+.trade-card-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--trans-normal);
+}
+.trade-card-item:hover { border-color: var(--border-focus); background: var(--bg-card-hover); }
+.trade-card-item:active { transform: scale(0.98); }
+.trade-icon-wrap {
+  width: 40px; height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.trade-icon-wrap.long  { background: var(--green-muted); color: var(--green); }
+.trade-icon-wrap.short { background: var(--red-muted);   color: var(--red); }
+.trade-info { flex: 1; min-width: 0; }
+.trade-symbol { font-size: 0.9rem; font-weight: 700; font-family: var(--font-mono); }
+.trade-meta-row { display: flex; gap: var(--sp-2); align-items: center; margin-top: 2px; flex-wrap: wrap; }
+.trade-meta-item { font-size: 0.7rem; color: var(--text-muted); }
+.trade-pnl { font-family: var(--font-mono); font-weight: 700; font-size: 0.9rem; text-align: right; }

@@ -1,0 +1,73 @@
+/* ============================================================
+   MARKET-SCAN.CSS
+   ============================================================ */
+
+.scan-category {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--sp-3);
+  overflow: hidden;
+  transition: var(--trans-normal);
+}
+.scan-category.opportunity { border-color: var(--accent); }
+
+.scan-cat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-3) var(--sp-4);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.scan-cat-header:hover { background: var(--bg-card-hover); }
+.scan-cat-left { display: flex; align-items: center; gap: var(--sp-3); }
+.scan-cat-icon {
+  width: 40px; height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+.scan-cat-name { font-size: 0.95rem; font-weight: 700; }
+.scan-cat-status { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
+.scan-cat-right { display: flex; align-items: center; gap: var(--sp-2); }
+
+.scan-body {
+  padding: var(--sp-4);
+  border-top: 1px solid var(--border-light);
+  display: none;
+}
+.scan-body.open { display: block; }
+
+.opportunity-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+.opportunity-label { font-size: 0.88rem; font-weight: 600; flex: 1; }
+
+.scan-expanded {
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  animation: viewFadeIn 0.2s ease;
+}
+.alert-flag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--orange-muted);
+  border: 1px solid var(--orange);
+  border-radius: var(--radius-sm);
+}
+.alert-flag-row.inactive {
+  background: var(--bg-elevated);
+  border-color: var(--border);
+}

@@ -1,0 +1,50 @@
+/* ============================================================
+   ANALYTICS.CSS
+   ============================================================ */
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+
+.win-rate-ring {
+  position: relative;
+  width: 90px; height: 90px;
+  flex-shrink: 0;
+}
+.ring-svg { transform: rotate(-90deg); }
+.ring-bg { fill: none; stroke: var(--bg-elevated); stroke-width: 8; }
+.ring-fill { fill: none; stroke: var(--accent); stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 1s ease; }
+.ring-fill.green { stroke: var(--green); }
+.ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.ring-pct { font-size: 1.1rem; font-weight: 800; font-family: var(--font-mono); }
+.ring-lbl { font-size: 0.6rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+
+.analytics-big-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--sp-4);
+  margin-bottom: var(--sp-3);
+}
+
+.behavior-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-bottom: 1px solid var(--border-light);
+}
+.behavior-row:last-child { border-bottom: none; }
+.behavior-bar-wrap { flex: 1; }
+.behavior-name { font-size: 0.8rem; font-weight: 500; color: var(--text-primary); margin-bottom: 4px; }
+.behavior-count { font-size: 0.72rem; font-weight: 700; color: var(--text-muted); white-space: nowrap; }
